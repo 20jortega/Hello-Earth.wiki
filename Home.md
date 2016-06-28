@@ -1,0 +1,5 @@
+Hello Earth my name is Joe I'm a 14 year-old teenager who wants to learn how to program and make life simpler, I want to change the world working for google or apple.Google is my favorite company next is Apple and next is Microsoft I think we can really change the world with technology and things to create peace not war for the future of the world and the peace of the Countries, I think "We are not here to fight, we are here to make a difference" and that difference is a good difference. Money is not a good reason for a person to die in war neither to kill someone else because that person can be a rival right now but it also can be a good father, friend, and a good husband. 
+
+
+                                                                                       Sincerely
+                                                                                            -Joe the Mexican
